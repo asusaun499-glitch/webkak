@@ -1,0 +1,1 @@
+<?php http_response_code(410); ?><!doctype html><html lang="th"><meta charset="utf-8"><title>ติดตั้งแล้ว</title><body><h2>ติดตั้งระบบแล้ว</h2><p>ฐานข้อมูล Had Lek POS ถูกสร้างและพร้อมใช้งานแล้ว หากต้องการติดตั้งใหม่ กรุณาติดต่อผู้ดูแลระบบ</p></body></html>
